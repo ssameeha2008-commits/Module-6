@@ -30,7 +30,7 @@ for animal in(obj_goldfish,obj_hammerhead):
 animal.type()
 ```
 ## OUTPUT
-![Uploading image.png…]()
+<img width="560" height="186" alt="image" src="https://github.com/user-attachments/assets/c9c8e30a-f557-4d37-b6ec-427af52f7d4d" />
 
 ## RESULT
 Therefore,The given python program is successfully verified!
